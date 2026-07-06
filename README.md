@@ -12,6 +12,7 @@ Paste a suspicious log, a CVE ID, a shady PowerShell one-liner, or a firewall ru
 ![Demo Screenshot](assets/demo_screenshot.png)
 
 *Above: the model correctly identifies an SSH brute-force attack that ended in a **successful** root login — a high-severity incident.*
+*因為DEMO對象為台灣人，所以output調整為繁體中文，若要輸出英文可以更改system prompt。*
 
 ---
 
